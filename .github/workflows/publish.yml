@@ -14,6 +14,9 @@ jobs:
             -   name: Checkout code
                 uses: actions/checkout@v4
 
+            -   name: Setup Bun
+                uses: oven-sh/setup-bun@v2
+
             -   name: Setup Node.js
                 uses: actions/setup-node@v4
                 with:
@@ -26,10 +29,10 @@ jobs:
                     NODE_AUTH_TOKEN: ${{ secrets.NPM_AUTH_TOKEN }}
 
             -   name: Install dependencies
-                run: npm install
+                run: bun install --frozen-lockfile
 
             -   name: Build
-                run: npm run build
+                run: bun run build
 
             -   name: Publish to NPM
                 run: npm publish
