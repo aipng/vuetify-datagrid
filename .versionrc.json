@@ -14,5 +14,9 @@
   ],
   "commitUrlFormat": "https://github.com/aipng/vuetify-datagrid/commit/{{hash}}",
   "compareUrlFormat": "https://github.com/aipng/vuetify-datagrid/compare/{{previousTag}}...{{currentTag}}",
-  "issueUrlFormat": "https://github.com/aipng/vuetify-datagrid/issues/{{id}}"
-} 
+  "issueUrlFormat": "https://github.com/aipng/vuetify-datagrid/issues/{{id}}",
+  "scripts": {
+    "prerelease": "test \"$(git rev-parse --abbrev-ref HEAD)\" = master || (echo 'Release only from master' >&2; exit 1)",
+    "posttag": "git push --follow-tags origin master"
+  }
+}
