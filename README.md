@@ -1,15 +1,28 @@
-# aipng/datagrid
+# @aipng/vuetify-datagrid
 
-Opiniated and extended version of Vuetify's datagrid component for Vue 3.
+Opinionated and extended version of Vuetify's datagrid component for Vue 3.
 
 Provides sorting, pagination, row selection and row expansion.
 
 This component builds upon Vuetify's foundation while adding more functionality and customization options.
 
+## Requirements
+
+- Vue 3.5+
+- Vuetify 3.8+ or 4
+
+Vue and Vuetify are peer dependencies; the host application provides them.
+
 ## Installation
 
 ```bash
-npm install aipng/datagrid
+npm install @aipng/vuetify-datagrid
+```
+
+Import the stylesheet once, for example in your `main.ts`:
+
+```ts
+import '@aipng/vuetify-datagrid/dist/vuetify-datagrid.css'
 ```
 
 # Datagrid
@@ -34,8 +47,8 @@ npm install aipng/datagrid
 </template>
 
 <script setup lang="ts">
-import { TheDatagrid } from 'aipng/datagrid'
-import type { DatagridColumnHeader, CursorPosition, SortItem } from 'aipng/datagrid'
+import { TheDatagrid } from '@aipng/vuetify-datagrid'
+import type { DatagridColumnHeader, CursorPosition, SortItem } from '@aipng/vuetify-datagrid'
 
 const headers: DatagridColumnHeader[] = [
   {
