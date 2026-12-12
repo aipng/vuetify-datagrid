@@ -110,14 +110,7 @@
 
 			<template #expanded-row="slotProps">
 				<slot name="expandedRow" v-bind="slotProps">
-					<td :colspan="slotProps.columns.length" class="py-2">
-						<h3>expandedRow slot (columns, item)</h3>
-						columns:
-						<pre>{{ slotProps.columns }}</pre>
-
-						item:
-						<pre>{{ slotProps.item }}</pre>
-					</td>
+					<td :colspan="slotProps.columns.length" />
 				</slot>
 			</template>
 		</VDataTableServer>
