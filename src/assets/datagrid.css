@@ -24,12 +24,12 @@
 
 /* hoverable row */
 .datagrid-table tbody tr:hover {
-	background: #ececec !important;
+	background: color-mix(in srgb, rgb(var(--v-theme-on-surface)) 8%, rgb(var(--v-theme-surface))) !important;
 }
 
 /* table header */
 .datagrid-table thead th {
-	background-color: #f5f5f5; /* Příklad světle šedé barvy */
+	background-color: color-mix(in srgb, rgb(var(--v-theme-on-surface)) 4%, rgb(var(--v-theme-surface)));
 }
 
 .datagrid-table .v-data-table__thead > tr > th {
@@ -49,11 +49,11 @@
 .datagrid-table .v-data-table__tbody > tr > td a,
 .datagrid-table .v-data-table__tbody > tr > td a:visited {
 	text-decoration: none !important;
-	color: #0371c5 !important;
+	color: rgb(var(--v-theme-primary)) !important;
 }
 
 .datagrid-table.v-data-table--fixed-header > .v-table__wrapper > table > thead > tr > th {
-	background-color: #f5f5f5;
+	background-color: color-mix(in srgb, rgb(var(--v-theme-on-surface)) 4%, rgb(var(--v-theme-surface)));
 }
 
 .datagrid-table .inactive .disabled {
