@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.1.1](https://github.com/aipng/vuetify-datagrid/compare/v1.1.0...v1.1.1) (2026-12-12)
+
+
+### Continuous Integration
+
+* publish via npm trusted publishing ([0ad0d40](https://github.com/aipng/vuetify-datagrid/commit/0ad0d402509bb9e45be1a1e70fbcc1eadaed3912))
+
+
+### Documentation
+
+* fix package name, add CSS import and requirements ([cb45a74](https://github.com/aipng/vuetify-datagrid/commit/cb45a742437790ac42010b5a61b048fc3a11f2a1))
+
 ## [1.1.0](https://github.com/aipng/vuetify-datagrid/compare/v1.0.4...v1.1.0) (2026-12-12)
 
 
