@@ -2,6 +2,28 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.1.0](https://github.com/aipng/vuetify-datagrid/compare/v1.0.4...v1.1.0) (2026-12-12)
+
+
+### Bug Fixes
+
+* empty default expanded row ([0f404f1](https://github.com/aipng/vuetify-datagrid/commit/0f404f1071dada68a48e6ffa562cf3ecc21d7564))
+* externalize vuetify subpaths, support vuetify 4 ([7507de1](https://github.com/aipng/vuetify-datagrid/commit/7507de10c959bc45988cae86484f1c09e10cbcea))
+* text-no-wrap class, import VBtn ([da6ba7c](https://github.com/aipng/vuetify-datagrid/commit/da6ba7c5f1450486f3dd7f586404f056a92ab61f))
+* use theme colors for dark mode ([95b3018](https://github.com/aipng/vuetify-datagrid/commit/95b30186687a314c938993905bcad9dd23b810ea))
+
+
+### Continuous Integration
+
+* add manual workflow dispatch ([22ebaf0](https://github.com/aipng/vuetify-datagrid/commit/22ebaf0e551a0d6af4c0e8170fb21a6d0da36fad))
+* install dependencies ([752bf07](https://github.com/aipng/vuetify-datagrid/commit/752bf07565128e4faaa9b5495f841c9a73f4b351))
+* test NPM auth ([54429f4](https://github.com/aipng/vuetify-datagrid/commit/54429f46ae5435c8970772bdd588f68be8a13990))
+
+
+### Builds
+
+* externalize @mdi/js ([03b6c9c](https://github.com/aipng/vuetify-datagrid/commit/03b6c9c00919e3be2858da33d0eccd5176005b2f))
+
 ### [1.0.4](https://github.com/aipng/vuetify-datagrid/compare/v1.0.3...v1.0.4) (2025-06-07)
 
 
