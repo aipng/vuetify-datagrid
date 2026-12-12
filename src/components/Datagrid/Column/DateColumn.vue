@@ -1,5 +1,5 @@
 <template>
-	<span v-if="value" class="text-nowrap">
+	<span v-if="value" class="text-no-wrap">
 		{{ formatDate(value) }}
 	</span>
 </template>

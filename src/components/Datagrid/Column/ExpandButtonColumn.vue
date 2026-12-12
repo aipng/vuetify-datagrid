@@ -20,6 +20,7 @@
 
 <script setup lang="ts" generic="T">
 	import { mdiChevronDown, mdiChevronUp } from '@mdi/js'
+	import { VBtn } from 'vuetify/components'
 
 	defineProps<{
 		internalItem: T,
