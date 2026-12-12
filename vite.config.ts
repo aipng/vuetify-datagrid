@@ -29,11 +29,12 @@ export default defineConfig({
       fileName: (format) => `index.${format}.js`
     },
     rollupOptions: {
-      external: ['vue', 'vuetify'],
+      external: [/^vue$/, /^vuetify(\/.*)?$/],
       output: {
         globals: {
           vue: 'Vue',
-          vuetify: 'Vuetify'
+          vuetify: 'Vuetify',
+          'vuetify/components': 'Vuetify.components'
         },
         exports: 'named',
         assetFileNames: (assetInfo) => {
